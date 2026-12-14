@@ -1,6 +1,6 @@
 cask "bergamot" do
-  version "0.4.0"
-  sha256 "45c3ac8adea780e842a0b166fe3881cae1dcbd122a6748d5e9d1ee0c12aa585a"
+  version "0.4.1"
+  sha256 "90666865eaf09844563c3a06e5cca01d7f9fa37ad26a597e782e82fb554ddc31"
 
   url "https://github.com/bnuprst/Bergamot/releases/download/v#{version}/bergamot-macos-universal.dmg"
   name "Bergamot"
